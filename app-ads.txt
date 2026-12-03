@@ -1,4 +1,1 @@
-# AdMob authorised sellers for Shadow Hunt.
-# ✏️ FILL IN when you have an AdMob account: replace this comment with the line AdMob shows you
-# (AdMob → Apps → app-ads.txt), which looks like:
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-5945080833797265, DIRECT, f08c47fec0942fa0
